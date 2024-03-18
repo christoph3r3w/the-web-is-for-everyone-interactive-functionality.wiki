@@ -12,7 +12,7 @@ https://github.com/orgs/fdnd-agency/projects/28/views/1
 # Approach
 
 * Follow a specific user story 
-* Create a design that addresses the user story
+* Create a design that addresses the user story 👉🏿 https://github.com/fdnd-agency/red-pers/issues/9
 * Make sketches: 
    * UML diagram 
    * wireflow
@@ -20,8 +20,10 @@ https://github.com/orgs/fdnd-agency/projects/28/views/1
 * Test the POST functionality and the overall design to see if it is progressively enhanced 
 
 
-## User story
+# Iterations
 
-https://github.com/fdnd-agency/red-pers/issues/9
+[ Iteration ☝🏿](https://github.com/christoph3r3w/the-web-is-for-everyone-interactive-functionality/wiki/Iteration-1)
+
+[ Iteration ✌🏿](https://github.com/christoph3r3w/the-web-is-for-everyone-interactive-functionality/wiki/Iteration-2)
 
 
