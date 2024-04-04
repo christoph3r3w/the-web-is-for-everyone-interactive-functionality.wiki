@@ -7,6 +7,44 @@
 # Build
 the goal of this project was to create a way for a user to interact with the site and leave something behind like a comment or a like. I sought out to do so, but i didn't succeed. here is what I have so far.
 
+I did utilized the mobile-first approach.
+
+```CSS
+
+body {
+    background-color: var(--B-white);
+    color: var(--B-black);
+    display: grid;
+    grid-template-columns:
+	[full-start]
+    minmax(2rem, auto)
+    [ct-start]
+    repeat(6, 1fr)
+    [ct-end]
+    minmax(2rem, auto)
+	[full-end];
+    grid-template-rows: min-content;
+	scrollbar-gutter: stable;
+	height: auto;
+  
+	background-color: rgba(231, 222, 210, 0.485);
+	background-color: var(--e-global-color-c6c7b91);	
+}
+```
+
+
+> media-queries
+```css 
+
+@media (min-width: 520px) {...
+@media (min-width: 768px) {...
+@media (min-width: 1200px) {...
+@media (min-width: 1560px) {...
+
+
+```
+
+
 
 # Test
 I tested to see if the website was progressively enhanced in this wiki [Progressive-enhancement](https://github.com/christoph3r3w/progressive-enhancement/wiki/Sprint-9-Red%E2%80%90pers)
