@@ -52,7 +52,7 @@ body {
 ```
 ### javascript
 
-I tried to make a menu side bar.
+I tried to make a menu sidebar. (not finished)
 ```javascript
 const menuBtn = document.querySelector('.menuBtn');
 const menu_exit = document.querySelector(".menu_exit");
