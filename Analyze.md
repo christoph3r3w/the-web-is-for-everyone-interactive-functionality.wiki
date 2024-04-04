@@ -21,10 +21,7 @@ https://github.com/orgs/fdnd-agency/projects/28/views/1
 
 
 # Iterations
-My DLC template consists of, a general analysis of the project and my approach. Two iterations that consist of designing, building, and testing. And lastly integration. 
+My DLC template consists of, a general analysis of the project and my approach. Two iterations that consist of designing, building, and testing. And lastly integration. [ 👉🏿 DLC ](https://github.com/christoph3r3w/the-web-is-for-everyone-interactive-functionality/wiki/Iteration-1)
 
-[ Iteration ☝🏿](https://github.com/christoph3r3w/the-web-is-for-everyone-interactive-functionality/wiki/Iteration-1)
-
-[ Iteration ✌🏿](https://github.com/christoph3r3w/the-web-is-for-everyone-interactive-functionality/wiki/Iteration-2)
 
 
