@@ -6,9 +6,14 @@
 ![image](https://github.com/christoph3r3w/the-web-is-for-everyone-interactive-functionality/assets/144007933/81185700-9bf3-4965-9bc7-ea3deb1dce6b)
 
 
+
 # Build
 the goal of this project was to create a way for a user to interact with the site and leave something behind like a comment or a like. I sought out to do so, but i didn't succeed. here is what I have so far.
 
+> this code has nothing to do with the "POST" method. it counts how often a site has been visited, which can be a nice statistic for the user. 
+![Screenshot 2024-04-05 001902](https://github.com/christoph3r3w/the-web-is-for-everyone-interactive-functionality/assets/144007933/6842eb9b-8c1a-4a9f-9a92-26f50a4554bb)
+
+### Mobile first
 I did utilized the mobile-first approach.
 
 ```CSS
