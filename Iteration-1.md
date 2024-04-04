@@ -9,4 +9,5 @@ the goal of this project was to create a way for a user to interact with the sit
 
 
 # Test
-first, I tested to see if the website was progressively enhanced in this wiki [Progressive-enhancement](https://github.com/christoph3r3w/progressive-enhancement/wiki/Sprint-9-Red%E2%80%90pers)
+I tested to see if the website was progressively enhanced in this wiki [Progressive-enhancement](https://github.com/christoph3r3w/progressive-enhancement/wiki/Sprint-9-Red%E2%80%90pers)
+
