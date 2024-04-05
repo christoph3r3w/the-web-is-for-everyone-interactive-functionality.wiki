@@ -1,4 +1,4 @@
-Answer with 🥸😶‍🌫️🤐🫣🤐😅✅
+Answer with 🤐🫣😅🥸✅
 
 1. Ik kan uitleggen wat Node.js is en waarvoor het gebruikt wordt 😅
 2. Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt 🥸
