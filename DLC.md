@@ -88,6 +88,7 @@ https://github.com/christoph3r3w/progressive-enhancement/wiki/PE-Redpers#can-i-u
 
 ### HTML validator
 > I managed to resolve some of the issues.
+
 ![Screenshot 2024-04-04 212620](https://github.com/christoph3r3w/the-web-is-for-everyone-interactive-functionality/assets/144007933/675f3289-d9cd-4b91-9d97-c0de52d89990)
 
 ![Screenshot 2024-04-04 212636](https://github.com/christoph3r3w/the-web-is-for-everyone-interactive-functionality/assets/144007933/937a2f96-1455-4471-81c2-d3bdbfd397e1)
